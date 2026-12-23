@@ -1,3 +1,8 @@
+The site itself: Copyright (c) 2026 Michele Santoro. All rights reserved.
+The software below belongs to its authors and is used under these licences.
+
+================================================================================
+
 @babel/runtime 7.29.20
 Licence: MIT
 
