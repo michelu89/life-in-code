@@ -1,1 +1,0 @@
-import{At as e,xn as t}from"./debug-Ds7KNCj5.js";function n(n,r,i){let a=new t(i.own(new e(r,72).rotateX(-Math.PI/2)),i.own(n));return a.name=`lake`,a}export{n as t};
