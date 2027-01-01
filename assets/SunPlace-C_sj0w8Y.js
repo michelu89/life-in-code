@@ -1,0 +1,1 @@
+import{t as e}from"./createPlace-BU_I-kvP.js";import{n as t}from"./sunFlight-D6PVj1OO.js";var n=e(t,[`sky/sun`]);export{n as default};

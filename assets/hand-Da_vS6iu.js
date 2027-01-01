@@ -1,1 +1,0 @@
-import{$o as e,ei as t}from"./index-CUCiCcco.js";var n=new e,r=new e,i=new e,a=new t;function o(e,t,o,s){return n.copy(t).multiplyScalar(s===`r`?1:-1).normalize(),r.copy(o).negate().addScaledVector(n,o.dot(n)).normalize(),e.setFromRotationMatrix(a.makeBasis(n,r,i.crossVectors(n,r)))}export{o as t};
