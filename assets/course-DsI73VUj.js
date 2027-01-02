@@ -1,0 +1,1 @@
+var e=e=>e.slice(1).map(([t,n],r)=>({x:(t+e[r][0])/2,z:(n+e[r][1])/2,heading:Math.atan2(t-e[r][0],n-e[r][1])}));export{e as t};

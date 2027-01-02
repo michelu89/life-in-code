@@ -1,0 +1,1 @@
+function e(e,t){let n=document.getElementById(e);n&&(n.style.transform=`scaleX(${t.toFixed(3)})`)}function t(e,t){let n=document.getElementById(e),r=document.documentElement.lang===`de`?t.replace(/(\d)\.(\d)/g,`$1,$2`):t;n&&n.textContent!==r&&(n.textContent=r)}export{t as n,e as t};

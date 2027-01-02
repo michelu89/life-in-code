@@ -1,0 +1,1 @@
+import{Qr as e,Zo as t}from"./index-Dz7fuvZ-.js";var n=new t,r=new t,i=new t,a=new e;function o(e,t,o,s){return n.copy(t).multiplyScalar(s===`r`?1:-1).normalize(),r.copy(o).negate().addScaledVector(n,o.dot(n)).normalize(),e.setFromRotationMatrix(a.makeBasis(n,r,i.crossVectors(n,r)))}export{o as t};
